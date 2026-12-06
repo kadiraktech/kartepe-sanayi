@@ -655,7 +655,7 @@ export default function App() {
             className="flex items-center group focus:outline-none shrink-0"
           >
             <img 
-              src="/public/assets/aistudio/image_371be2e1.png" 
+              src="/assets/aistudio/image_371be2e1.png"
               alt="S.S. Kartepe Küçük Sanayi Kooperatifi" 
               className="h-12 sm:h-14 w-auto object-contain group-hover:opacity-95 transition-opacity"
             />
@@ -1596,7 +1596,7 @@ export default function App() {
           <div className="space-y-4 md:col-span-1">
             <div className="inline-block p-2.5 bg-white rounded-2xl shadow-md border border-slate-200">
               <img 
-                src="/public/assets/aistudio/image_371be2e1.png" 
+                src="/assets/aistudio/image_371be2e1.png"
                 alt="Logo" 
                 className="h-12 w-auto object-contain"
               />
