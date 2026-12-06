@@ -1,0 +1,6 @@
+{
+  "name": "S.S. Kartepe Küçük Sanayi Hizmet ve İşletme Kooperatifi",
+  "description": "S.S. Kartepe Küçük Sanayi Hizmet ve İşletme Kooperatifi resmi kurumsal web arayüzü. Firmalar, ürünler, iş ilanları, haberler ve sektörler.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
